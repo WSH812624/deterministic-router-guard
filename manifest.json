@@ -1,0 +1,23 @@
+{
+  "package_type": "plugin",
+  "id": "deterministic-router-guard",
+  "name": "deterministic-router-guard",
+  "display_name": "Deterministic Router Guard",
+  "version": "0.1.0",
+  "description": "面向 openJiuwen 与多智能体应用的确定性调度与状态机控制权保护组件：提供状态机所有权隔离、多智能体路由白名单、非法状态跳转与前置门禁拦截、越权模型状态字段剥离及 SHA-256 可审计流转凭据，内置零参标准 DeterministicRouterRail（AgentRail）。源码仓库：https://github.com/WSH812624/deterministic-router-guard",
+  "tags": [
+    "router-guard",
+    "state-machine",
+    "multi-agent",
+    "rail",
+    "guardrail"
+  ],
+  "license": "Apache-2.0",
+  "repository": "https://github.com/WSH812624/deterministic-router-guard",
+  "rails": [
+    {
+      "file": "rail.py",
+      "class": "DeterministicRouterRail"
+    }
+  ]
+}
